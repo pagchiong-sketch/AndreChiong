@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Andre Chiong</title>
+
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            background-color: rgb(238, 232, 225);
+        }
+
+        header {
+            background-color: rgb(228, 182, 123);
+            color: cornsilk;
+            text-align: center; 
+            padding: 30px 20px;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h1, h2 {
+            text-align: center; 
+        }
+
+        h2 {
+            color: rgb(228, 182, 123);
+            border-bottom: 2px solid rgb(228, 182, 123);
+            padding-bottom: 10px;
+        }
+
+        ul {
+            margin-top: 20px;
+            line-height: 1.8;
+        }
+
+        .gallery {
+            position: relative;
+            margin-top: 50px;
+            height: 550px;
+        }
+
+        .gallery img {
+            width: 230px;
+            height: 260px;
+            object-fit: cover;
+            background: white;
+            padding: 10px 10px 40px 10px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+            position: absolute;
+            transition: all 0.4s ease;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .gallery img:nth-child(1) {
+            top: 20px;
+            left: 80px;
+            transform: rotate(-8deg);
+        }
+
+        .gallery img:nth-child(2) {
+            top: 180px;
+            left: 380px;
+            transform: rotate(6deg);
+        }
+
+        .gallery img:nth-child(3) {
+            top: 60px;
+            left: 650px;
+            transform: rotate(-5deg);
+        }
+
+        .gallery img:nth-child(4) {
+            top: 300px;
+            left: 200px;
+            transform: rotate(10deg);
+        }
+
+        .gallery img:hover {
+            transform: rotate(0deg) scale(1.1);
+            z-index: 10;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Personal Blog</h1>
+    </header>
+
+    <section>
+
+        
+        <h2>Short Introduction</h2>
+        <p>
+            Hi! I'm Andre, a fun and energetic student from sps, you can contact me through my facebook and instagram.
+        </p>
+
+        <h2>About Me</h2>
+        <p>
+            Hello! I'm Andre Chiong and while I consider myself an ordinary person, from a show I really enjoyed, it was said that 
+            "you don't have to be special to do something special." My friends say that I'm quite outgoing and energetic, 
+            but personally, my energy depends on the people surrounding me. I take my studies seriously and hope to become 
+            a psychiatrist one day.
+        </p>
+
+        <h2>Hobbies</h2>
+        <ul>
+            <li>Writing</li>
+            <li>Badminton</li>
+            <li>Travelling</li>
+            <li>Watching anime</li>
+            <li>Listening to music</li>
+        </ul>
+
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <img src="download.jpg" alt="Gallery Image 1">
+            <img src="download2.jpg" alt="Gallery Image 2">
+            <img src="download3.jpg" alt="Gallery Image 3">
+         
+        </div>
+    </section>
+
+</body>
+</html>
